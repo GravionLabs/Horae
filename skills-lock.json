@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "skills": {
+    "csharp-scripts": {
+      "source": "dotnet/skills",
+      "ref": "cb7c10bd32b250459632df9e6fa1350cdaf00b18",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/csharp-scripts/SKILL.md",
+      "computedHash": "a1ef744e670b86b10b3605a6638e7896c1c977fd490f5eed96e43a615f43d7ff"
+    },
+    "dotnet-aspire": {
+      "source": "GravionLabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet/dotnet-aspire/SKILL.md",
+      "computedHash": "0e2352c5d7aecc028b210fd6d7933eef99306860fff03f15fc9b20e871130e60"
+    },
+    "dotnet-create-solution": {
+      "source": "GravionLabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet/dotnet-create-solution/SKILL.md",
+      "computedHash": "56202fa873f4c07402d43fcda0bebc8d0af84fac8404caeadedcb579ed199f83"
+    },
+    "dotnet-implementation": {
+      "source": "GravionLabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet/dotnet-implementation/SKILL.md",
+      "computedHash": "2f81ab46a968d42d8477843fdf51784c49b1a4a1414512254717f80142d94bde"
+    },
+    "dotnet-mcp-server-generator": {
+      "source": "GravionLabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet/dotnet-mcp-server-generator/SKILL.md",
+      "computedHash": "1ae20c9b8cfaff601b73066199875d8d0b1bfb19ddc448af1346cb51af094a27"
+    },
+    "dotnet-pinvoke": {
+      "source": "dotnet/skills",
+      "ref": "cb7c10bd32b250459632df9e6fa1350cdaf00b18",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/dotnet-pinvoke/SKILL.md",
+      "computedHash": "d3c19a87e6c081956a9e81c4aeee734428c0fe71145cfc7465e81b31fd9ebcd4"
+    },
+    "dotnet-test": {
+      "source": "GravionLabs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet/dotnet-test/SKILL.md",
+      "computedHash": "3a74da8713e381eaa34516383ca1e41ffda20f91464d8bfadab95d2e54f08587"
+    },
+    "nuget-trusted-publishing": {
+      "source": "dotnet/skills",
+      "ref": "cb7c10bd32b250459632df9e6fa1350cdaf00b18",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/nuget-trusted-publishing/SKILL.md",
+      "computedHash": "946400f366d949e0d23652641517f44159a363841553ef8c06a77f3f6754d7f3"
+    }
+  }
+}
