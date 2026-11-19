@@ -38,7 +38,7 @@ jobs:
 
       - name: Determine version
         id: version
-        uses: GravionLabs/ci/versioning/determine-version@main
+        uses: GravionLabs/ci/versioning/determine-version@v1
         with:
           gitversion-config-file: GitVersion.yml
 
@@ -52,24 +52,24 @@ jobs:
       pull-requests: write
     steps:
       - name: Build
-        uses: GravionLabs/ci/dotnet/build@main
+        uses: GravionLabs/ci/dotnet/build@v1
         with:
           dotnet-project: Horae.slnx
           verbosity: ${{ github.event.inputs.verbosity || 'minimal' }}
 
       - name: Test & Coverage
-        uses: GravionLabs/ci/dotnet/test@main
+        uses: GravionLabs/ci/dotnet/test@v1
         with:
           test-project: 'test/**/*.Tests.csproj'
 
       - name: Pack
-        uses: GravionLabs/ci/dotnet/nuget/pack@main
+        uses: GravionLabs/ci/dotnet/nuget/pack@v1
         with:
           dotnet-project: Horae.slnx
           version: ${{ needs.determine-version.outputs.nuget-version }}
 
       - name: Verify package contents
-        uses: GravionLabs/ci/dotnet/nuget/verify-package@main
+        uses: GravionLabs/ci/dotnet/nuget/verify-package@v1
         with:
           files: |
             lib/net8.0/Horae.dll
@@ -91,14 +91,14 @@ jobs:
       packages: write
     steps:
       - name: Publish to GitHub Packages
-        uses: GravionLabs/ci/dotnet/nuget/publish@main
+        uses: GravionLabs/ci/dotnet/nuget/publish@v1
         with:
           feed-url: 'https://nuget.pkg.github.com/GravionLabs/index.json'
           api-key: ${{ secrets.GITHUB_TOKEN }}
           download-artifact: 'true'
 
       - name: Publish to NuGet.org
-        uses: GravionLabs/ci/dotnet/nuget/publish@main
+        uses: GravionLabs/ci/dotnet/nuget/publish@v1
         with:
           feed-url: 'https://api.nuget.org/v3/index.json'
           api-key: ${{ secrets.NUGET_API_KEY }}
@@ -115,7 +115,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Create release
-        uses: GravionLabs/ci/versioning/gh-release@main
+        uses: GravionLabs/ci/versioning/gh-release@v1
         with:
           version: ${{ needs.determine-version.outputs.semver }}
           cliff-config: cliff.toml
@@ -140,7 +140,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Build DocFX
-        uses: GravionLabs/ci/pages/docfx@main
+        uses: GravionLabs/ci/pages/docfx@v1
         with:
           solution: Horae.slnx
 
