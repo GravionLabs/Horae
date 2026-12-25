@@ -1,11 +1,4 @@
 {
   "version": 1,
-  "skills": {
-    "dotnet-mcp-server-generator": {
-      "source": "GravionLabs/skills",
-      "sourceType": "github",
-      "skillPath": "skills/dotnet/dotnet-mcp-server-generator/SKILL.md",
-      "computedHash": "1ae20c9b8cfaff601b73066199875d8d0b1bfb19ddc448af1346cb51af094a27"
-    }
-  }
+  "skills": {}
 }
