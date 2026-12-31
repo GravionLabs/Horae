@@ -59,3 +59,7 @@ api/*.yml
 api/.manifest
 # git worktrees
 .worktrees/
+
+# Skills are installed on each machine
+.agents/skills/
+.claude/skills/
